@@ -1,0 +1,3 @@
+LIGHT|LGT-101|Living Room Light|true|100|Warm White
+THERMOSTAT|THR-202|Hallway Thermo|true|22.0|COOL
+CAMERA|CAM-303|Front Door Cam|true|true|true
